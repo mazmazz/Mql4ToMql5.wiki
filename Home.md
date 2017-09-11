@@ -1,7 +1,5 @@
 This guide will teach you how to port your MQL4 code so that it works in both MT4 and MT5. The goal is to allow you to use the same codebase for both versions and cross-compile between the two.
 
-View the menu to learn about MQL4 and MQL5 differences in various areas.
-
 *Please contribute to this guide! If something is missing, please submit an issue.*
 
 # Why port your project to MQL5?
@@ -81,3 +79,5 @@ For more details on a certain topic, you can view these links:
 
 * [MQL4 to MQL5 Equivalency Tables](https://www.mql5.com/en/articles/81) - Contains a table of MQL4 and MQL5 method and constant equivalents -- thorough but missing certain areas like Orders
 * [MQL5 Docs - Moving from MQL4 to MQL5](https://www.mql5.com/en/docs/migration) - A brief discussion on porting considerations
+
+View the menu on top of the page to learn about MQL4 and MQL5 differences.
